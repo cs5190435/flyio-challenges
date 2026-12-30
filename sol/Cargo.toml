@@ -9,10 +9,10 @@ serde = { version = "1.0", features = ["derive", "std"]}
 serde_json = {version = "1.0", features = ["std"]}
 
 
-[[bin]]
-name = "echo"
-path = "src/echo.rs"
-
-[[bin]]
-name = "unq-id-gen"
-path = "src/unq_id_gen.rs"
+# [[bin]]
+# name = "echo"
+# path = "src/echo.rs"
+#
+# [[bin]]
+# name = "unq-id-gen"
+# path = "src/unq_id_gen.rs"
